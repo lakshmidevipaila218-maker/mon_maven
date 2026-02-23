@@ -9,14 +9,19 @@ public class Gitdemo {
 		System.out.println("LOgin user");
 		
 	}
-public static void register() {
+public static void Register() {
 		
-		System.out.println("rigister user");
+		System.out.println("Rigister user");
 		
 	}
 public static void supplier() {
 	
 	System.out.println(" supplier");
+	
+}
+public static void supplierlogout() {
+	
+	System.out.println(" supplier logout");
 	
 }
 }
